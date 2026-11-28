@@ -46,6 +46,10 @@ jobs:
             npx cap sync android
           fi
 
+      - name: Gerar icone do app a partir de assets/
+        working-directory: forja
+        run: npx capacitor-assets generate --android
+
       - name: Commitar pasta android/ se for nova
         working-directory: forja
         run: |
